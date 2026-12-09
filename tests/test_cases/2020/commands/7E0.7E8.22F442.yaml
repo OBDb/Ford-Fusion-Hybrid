@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     FUSIONH_BAT_V_7E0: 14.743
   response: 7E80562F4423997
+- expected_values:
+    FUSIONH_BAT_V_7E0: 14.769
+  response: 7E80562F44239B1
+- expected_values:
+    FUSIONH_BAT_V_7E0: 14.794
+  response: 7E80562F44239CA
