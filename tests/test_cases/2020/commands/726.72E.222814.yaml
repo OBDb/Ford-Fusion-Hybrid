@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     FUSIONH_TP_FR: 38.4
   response: '72E056228140300'
+- expected_values:
+    FUSIONH_TP_FR: 93.35
+  response: 72E05622814074B
