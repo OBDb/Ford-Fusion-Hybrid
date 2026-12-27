@@ -1,0 +1,8 @@
+command_id: 7E4.7EC.224805
+test_cases:
+- expected_values:
+    FUSIONH_CONTACTOR_V_POS: 289.12
+  response: 7EC056248053878
+- expected_values:
+    FUSIONH_CONTACTOR_V_POS: 289.62
+  response: 7EC056248053891

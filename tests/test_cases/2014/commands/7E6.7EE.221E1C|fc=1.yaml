@@ -1,0 +1,8 @@
+command_id: 7E6.7EE.221E1C|fc=1
+test_cases:
+- expected_values:
+    FUSIONH_TT: 15.0625
+  response: 7EE05621E1C00F1
+- expected_values:
+    FUSIONH_TT: 15.4375
+  response: 7EE05621E1C00F7

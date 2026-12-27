@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22038E
+test_cases:
+- expected_values:
+    FUSIONH_EVAP_V: 2607
+  response: 7E80562038E0A2F
+- expected_values:
+    FUSIONH_EVAP_V: 2717
+  response: 7E80562038E0A9D

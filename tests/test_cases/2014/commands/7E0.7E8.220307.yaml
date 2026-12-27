@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220307
+test_cases:
+- expected_values:
+    FUSIONH_LPFP_DUTY: 33.63037
+  response: 7E8056203072B0C
+- expected_values:
+    FUSIONH_LPFP_DUTY: 33.74634
+  response: 7E8056203072B32

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221166
+test_cases:
+- expected_values:
+    FUSIONH_EVAP_PURGE_CMD: 0
+  response: '7E8056211660000'
+- expected_values:
+    FUSIONH_EVAP_PURGE_CMD: 24.61548
+  response: 7E8056211661F82

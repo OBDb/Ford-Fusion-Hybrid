@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    FUSIONH_RPM: 1165.75
+  response: 7E80562F40C1237
+- expected_values:
+    FUSIONH_RPM: 1170.5
+  response: 7E80562F40C124A

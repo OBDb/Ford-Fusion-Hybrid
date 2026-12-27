@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F443
+test_cases:
+- expected_values:
+    FUSIONH_ENG_LOAD_ACT: 31.37255
+  response: 7E80562F4430050
+- expected_values:
+    FUSIONH_ENG_LOAD_ACT: 34.5098
+  response: 7E80562F4430058

@@ -1,0 +1,5 @@
+command_id: 7E6.7EE.22DD05
+test_cases:
+- expected_values:
+    FUSIONH_OUTSIDE_T: 61
+  response: 7EE0462DD0537

@@ -1,0 +1,5 @@
+command_id: 7E6.7EE.221E12
+test_cases:
+- expected_values:
+    FUSIONH_GEAR_CMD: PARK
+  response: 7EE04621E1246

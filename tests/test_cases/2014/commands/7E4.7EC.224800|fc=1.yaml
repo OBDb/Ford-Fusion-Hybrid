@@ -1,0 +1,5 @@
+command_id: 7E4.7EC.224800|fc=1
+test_cases:
+- expected_values:
+    FUSIONH_HVBAT_T: 14
+  response: 7EC0462480040

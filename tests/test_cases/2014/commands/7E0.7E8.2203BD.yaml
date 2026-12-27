@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203BD
+test_cases:
+- expected_values:
+    FUSIONH_CL_LC: 0.00781
+  response: 7E8056203BD0040
+- expected_values:
+    FUSIONH_CL_LC: 0.01001
+  response: 7E8056203BD0052

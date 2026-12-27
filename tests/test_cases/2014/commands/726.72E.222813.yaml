@@ -1,0 +1,5 @@
+command_id: 726.72E.222813
+test_cases:
+- expected_values:
+    FUSIONH_TP_FL: 27.75
+  response: 72E05622813022B

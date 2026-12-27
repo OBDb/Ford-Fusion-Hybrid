@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203B9
+test_cases:
+- expected_values:
+    FUSIONH_FAN_SPD_DES: 31.76623
+  response: 7E8056203B928A9
+- expected_values:
+    FUSIONH_FAN_SPD_DES: 31.94934
+  response: 7E8056203B928E5
