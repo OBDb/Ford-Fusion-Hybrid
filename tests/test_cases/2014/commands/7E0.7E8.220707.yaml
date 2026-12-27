@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220707
+test_cases:
+- expected_values:
+    FUSIONH_GRILL_SHUT_DC: 51.76471
+  response: '7E80462070784'
+- expected_values:
+    FUSIONH_GRILL_SHUT_DC: 52.15686
+  response: '7E80462070785'

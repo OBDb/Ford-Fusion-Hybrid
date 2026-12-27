@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F40B
+test_cases:
+- expected_values:
+    FUSIONH_MAP: 10.73288
+  response: 7E80462F40B4A
+- expected_values:
+    FUSIONH_MAP: 11.31304
+  response: 7E80462F40B4E

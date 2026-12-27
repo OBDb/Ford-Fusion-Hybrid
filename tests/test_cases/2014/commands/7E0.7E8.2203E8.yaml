@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2203E8
+test_cases:
+- expected_values:
+    FUSIONH_OAR: -0.33716
+  response: 7E8056203E8EA6C

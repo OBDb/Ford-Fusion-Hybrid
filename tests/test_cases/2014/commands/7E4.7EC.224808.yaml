@@ -1,0 +1,6 @@
+command_id: 7E4.7EC.224808
+test_cases:
+- expected_values:
+    FUSIONH_HVBAT_T_MAX: 14
+    FUSIONH_HVBAT_T_MIN: 13
+  response: 7EC07624808403F3240

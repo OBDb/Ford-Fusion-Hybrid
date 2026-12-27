@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    FUSIONH_CAT_TEMP: 526.2
+  response: 7E80562F43C161E

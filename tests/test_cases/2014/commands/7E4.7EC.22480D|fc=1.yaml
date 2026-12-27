@@ -1,0 +1,8 @@
+command_id: 7E4.7EC.22480D|fc=1
+test_cases:
+- expected_values:
+    FUSIONH_HVBAT_V: 289.92
+  response: 7EC0562480D7140
+- expected_values:
+    FUSIONH_HVBAT_V: 290.79
+  response: 7EC0562480D7197

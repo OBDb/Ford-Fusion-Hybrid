@@ -1,0 +1,5 @@
+command_id: 7E4.7EC.22483F
+test_cases:
+- expected_values:
+    FUSIONH_BAT_V_VARIATION_BAT: 0.01
+  response: 7EC0562483F000A

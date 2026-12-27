@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220404
+test_cases:
+- expected_values:
+    FUSIONH_KS2_RAW: 41
+  response: '7E8056204040029'
+- expected_values:
+    FUSIONH_KS2_RAW: 42
+  response: 7E805620404002A

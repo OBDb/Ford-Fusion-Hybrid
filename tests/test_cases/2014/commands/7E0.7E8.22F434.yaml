@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F434
+test_cases:
+- expected_values:
+    FUSIONH_AIR_FUEL_RAT: 14.53934
+  response: 7E80762F4347F1E7FF6
+- expected_values:
+    FUSIONH_AIR_FUEL_RAT: 14.55096
+  response: 7E80762F4347F387FF8

@@ -1,0 +1,5 @@
+command_id: 7E4.7EC.224804
+test_cases:
+- expected_values:
+    FUSIONH_HV_NEG_LEAK_V: 0
+  response: 7EC056248040000
